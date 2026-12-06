@@ -904,8 +904,8 @@ const response = await fetch(`${API_URL}/api/contact`, {
           </div>
 
           <a
-            href="/Orji-Emmanuel-Udeagha-CV.pdf"
-            download="Orji-Emmanuel-Udeagha-CV.pdf"
+            href="/Orji-Emmanuel-Udeagha-CV.pdf.docx"
+            download="Orji-Emmanuel-Udeagha-CV.pdf.docx"
           >
             Download CV <ArrowUpRight size={14} />
           </a>  
